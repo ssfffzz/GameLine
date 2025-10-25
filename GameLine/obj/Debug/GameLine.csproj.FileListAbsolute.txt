@@ -1,0 +1,11 @@
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\obj\Debug\GameLine.csproj.AssemblyReference.cache
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\obj\Debug\GameLine.csproj.SuggestedBindingRedirects.cache
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\obj\Debug\GameLine.Form1.resources
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\obj\Debug\GameLine.Properties.Resources.resources
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\obj\Debug\GameLine.csproj.GenerateResource.cache
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\obj\Debug\GameLine.csproj.CoreCompileInputs.cache
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\bin\Debug\GameLine.exe.config
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\bin\Debug\GameLine.exe
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\bin\Debug\GameLine.pdb
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\obj\Debug\GameLine.exe
+C:\Users\yl\Desktop\C#高阶内容\GameLine\GameLine\obj\Debug\GameLine.pdb
