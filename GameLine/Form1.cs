@@ -18,7 +18,7 @@ namespace GameLine
             InitializeComponent();
             Inital();
         }
-
+        public int a = 0;
         Label firstIcon = null;
         Label secondIcon = null;
         public Random random = new Random();
@@ -43,14 +43,14 @@ namespace GameLine
             //        icons.RemoveAt(randomNum);
             //    }
             //}
-            //和上面等效
+            //和上面等效，在这里测试下仓库功能
             foreach (var item in tableLayoutPanel1.Controls.OfType<Label>())
             {
-                int randomNum = random.Next(icons.Count);          
+                int randomNum = random.Next(icons.Count);
                 item.Text = icons[randomNum];
                 item.ForeColor = item.BackColor;
                 icons.RemoveAt(randomNum);
-                
+
             }
         }
 
